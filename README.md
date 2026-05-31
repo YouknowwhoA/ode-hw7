@@ -16,7 +16,6 @@ ODE 课程作业：Hodgkin-Huxley 神经元模型的数值求解与行波（trav
 ## 运行
 
 ```bash
-cd projects/ode_hw7
 python3 hh_hw7_solver.py
 ```
 
